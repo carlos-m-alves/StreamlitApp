@@ -76,7 +76,7 @@ soupsieve==2.5
 statsmodels==0.14.1
 streamlit==1.32.1
 streamlit-aggrid==0.3.4.post3
-sympy==1.12
+sympy==1.14.0
 tenacity==8.2.3
 threadpoolctl==3.3.0
 tokenizers==0.15.2
